@@ -1,4 +1,4 @@
-package com.snow.api_gateway.circuitbreaker;
+package com.snow.weir.circuitbreaker;
 
 import io.github.resilience4j.circuitbreaker.CircuitBreakerRegistry;
 import lombok.extern.slf4j.Slf4j;

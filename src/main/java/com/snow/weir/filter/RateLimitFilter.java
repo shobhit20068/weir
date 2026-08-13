@@ -1,8 +1,8 @@
-package com.snow.api_gateway.filter;
+package com.snow.weir.filter;
 
-import com.snow.api_gateway.ratelimit.CustomRedisRateLimiter;
-import com.snow.api_gateway.ratelimit.RateLimitConfig;
-import com.snow.api_gateway.ratelimit.RateLimitTierResolver;
+import com.snow.weir.ratelimit.CustomRedisRateLimiter;
+import com.snow.weir.ratelimit.RateLimitConfig;
+import com.snow.weir.ratelimit.RateLimitTierResolver;
 import org.springframework.cloud.gateway.filter.GatewayFilterChain;
 import org.springframework.cloud.gateway.filter.GlobalFilter;
 import org.springframework.cloud.gateway.filter.ratelimit.KeyResolver;

@@ -1,4 +1,4 @@
-# 🚦 Distributed API Gateway with Rate Limiting & Resilience
+# 🚦 weir — Distributed API Gateway with Rate Limiting & Resilience
 
 A **production-grade API Gateway** built using **Spring Boot, Spring Cloud Gateway, Redis, and Resilience4j** that provides **distributed rate limiting**, **fault tolerance**, and **real-time observability**.
 

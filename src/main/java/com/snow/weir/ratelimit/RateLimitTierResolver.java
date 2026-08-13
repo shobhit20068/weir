@@ -1,4 +1,4 @@
-package com.snow.api_gateway.ratelimit;
+package com.snow.weir.ratelimit;
 
 import org.springframework.stereotype.Component;
 import org.springframework.web.server.ServerWebExchange;

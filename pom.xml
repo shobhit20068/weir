@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.snow</groupId>
-	<artifactId>api-gateway</artifactId>
+	<artifactId>weir</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>api-gateway</name>
+	<name>weir</name>
 	<description>Distributed API Gateway with Rate Limiting</description>
 	<url/>
 	<licenses>

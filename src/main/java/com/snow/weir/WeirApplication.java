@@ -1,13 +1,13 @@
-package com.snow.api_gateway;
+package com.snow.weir;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ApiGatewayApplication {
+public class WeirApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ApiGatewayApplication.class, args);
+		SpringApplication.run(WeirApplication.class, args);
 	}
 
 }

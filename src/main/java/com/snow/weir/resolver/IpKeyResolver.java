@@ -1,4 +1,4 @@
-package com.snow.api_gateway.resolver;
+package com.snow.weir.resolver;
 
 import org.springframework.cloud.gateway.filter.ratelimit.KeyResolver;
 import org.springframework.stereotype.Component;

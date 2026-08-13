@@ -1,4 +1,4 @@
-package com.snow.api_gateway.circuitbreaker;
+package com.snow.weir.circuitbreaker;
 
 
 import org.springframework.http.HttpStatus;

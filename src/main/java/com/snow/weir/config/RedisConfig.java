@@ -1,6 +1,6 @@
-package com.snow.api_gateway.config;
+package com.snow.weir.config;
 
-import com.snow.api_gateway.ratelimit.TokenBucketState;
+import com.snow.weir.ratelimit.TokenBucketState;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.data.redis.connection.ReactiveRedisConnectionFactory;

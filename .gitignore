@@ -33,3 +33,7 @@ build/
 .vscode/
 
 .DS_Store
+
+### App runtime ###
+app.log
+app.pid

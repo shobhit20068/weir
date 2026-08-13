@@ -1,4 +1,4 @@
-package com.snow.api_gateway.ratelimit;
+package com.snow.weir.ratelimit;
 
 import java.io.Serializable;
 
