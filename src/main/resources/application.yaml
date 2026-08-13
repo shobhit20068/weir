@@ -10,6 +10,15 @@ spring:
       host: localhost
       port: 6379
 
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/weir
+    username: weir
+    password: weir
+
+  sql:
+    init:
+      mode: always
+
   cloud:
     gateway:
       # -----------------------------
@@ -101,6 +110,20 @@ resilience4j:
           - java.util.concurrent.TimeoutException
           - org.springframework.web.server.ResponseStatusException
           - org.springframework.cloud.gateway.support.TimeoutException
+
+# -----------------------------
+# Weir — LLM providers
+# -----------------------------
+weir:
+  providers:
+    ollama:
+      base-url: http://localhost:11434
+    openai:
+      base-url: https://api.openai.com
+      api-key: ${OPENAI_API_KEY:}
+    anthropic:
+      base-url: https://api.anthropic.com
+      api-key: ${ANTHROPIC_API_KEY:}
 
 # -----------------------------
 # Observability / Actuator
